@@ -1,0 +1,17 @@
+[
+    {
+        "id": "M-01",
+        "subject": "Kosten für den Workshop",
+        "body": "Hallo, kostet die Teilnahme am Python-Workshop etwas? Vielen Dank!"
+    },
+    {
+        "id": "M-02",
+        "subject": "Ort und Vorkenntnisse",
+        "body": "Hallo, findet der Workshop vor Ort statt? Und muss ich schon Python können?"
+    },
+    {
+        "id": "M-03",
+        "subject": "Aufzeichnung am Samstag",
+        "body": "Hallo, ich kann am Samstag leider nicht teilnehmen. Wird es eine Aufzeichnung geben?"
+    }
+]
